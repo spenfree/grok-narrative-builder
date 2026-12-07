@@ -1,0 +1,6 @@
+interface:
+  display_name: "Narrative History"
+  short_description: "Build source-tracked narrative histories"
+  default_prompt: "Use $grok-narrative-builder to create an in-universe narrative history of a universe I name, beginning with the project brief."
+policy:
+  allow_implicit_invocation: true

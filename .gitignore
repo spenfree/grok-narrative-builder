@@ -1,0 +1,15 @@
+# secrets and local state: never commit
+.env
+*.key
+*token*.txt
+*oauth*.json
+settings.json
+logs/
+out/
+data/
+state/
+inputs/
+__pycache__/
+*.pyc
+*.bak
+*.bak-*

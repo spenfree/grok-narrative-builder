@@ -1,0 +1,36 @@
+# quote_banlist.txt — TEMPLATE. Copy to a PROJECT root, not this folder.
+#
+# Quotations that a research note INVENTED and punctuated as verbatim testimony.
+# voice_lint.py walks up from the linted file (max 4 levels) looking for a file
+# named exactly `quote_banlist.txt`, and FAILS any chapter containing one of
+# these phrases. See VOICE.md A8 — the fabrication gate.
+#
+# WHY THIS FILE EXISTS
+# A harvest against the Warhammer 40k corpus in August 2026 found five
+# compressions that earlier note-writers had set inside quotation marks and
+# that no source contains. Nothing else in the toolchain can catch that. A
+# fabricated quotation passes every rhythm, density and structure check ever
+# written, and reads as the most diligent sentence on the page.
+#
+# RULES
+#   * One phrase per line. Matching is case-insensitive substring.
+#   * Keep the phrase SHORT — the distinctive core, not the whole sentence.
+#     Long entries miss when the prose paraphrases slightly.
+#   * NEVER delete a line. If a phrase is later verified as genuine, comment it
+#     out with the locator that cleared it. The history is the point.
+#   * `#` comments and blank lines are ignored.
+#
+# PROVENANCE DISCIPLINE
+# Record where each entry came from. An unverified report of a fabrication is
+# still only a report — but banning a phrase is the SAFE direction of error, so
+# list it first and verify afterwards.
+
+# ---------------------------------------------------------------------------
+# Example entries (from the 40k report of 2026-08-12; REPORTED, not independently
+# verified here — the 40k project holds the corpus that settles them):
+#
+# I wait for you and I forgive you
+# By His will alone! I defy you
+# ---------------------------------------------------------------------------
+
+# Add project entries below.
